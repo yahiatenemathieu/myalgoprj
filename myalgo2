@@ -1,0 +1,29 @@
+    Algorithm Analyse_Phrase
+
+    Variables
+    c : caractère
+    longueur : entier ← 0
+    nbMots : entier ← 1
+    nbVoyelles : entier ← 0
+
+Début
+    Lire(c)
+
+    Tant que c ≠ '.' faire
+        longueur ← longueur + 1
+
+        Si c = ' ' alors
+            nbMots ← nbMots + 1
+        FinSi
+
+        Si c = 'a' ou c = 'e' ou c = 'i' ou c = 'o' ou c = 'u'
+        ou c = 'A' ou c = 'E' ou c = 'I' ou c = 'O' ou c = 'U' alors
+            nbVoyelles ← nbVoyelles + 1
+        FinSi
+
+        Lire(c)
+    FinTantQue
+
+    Afficher "Longueur de la phrase = ", longueur
+    Afficher "Nombre de mots = ", nbMots
+    Afficher "Nombre de voyelles = ", nbVoyelles
